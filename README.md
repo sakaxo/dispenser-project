@@ -20,11 +20,4 @@ Watch here 👉 [https://youtu.be/S3wasMZwf3k](https://youtu.be/S3wasMZwf3k)
 
 ---
 
-## 🔗 Links
-
-- GitHub Repo: [xonovate/dispenser-rnd](https://github.com/xonovate/dispenser-rnd.git)
-- LinkedIn: [Xonovate Tech](https://www.linkedin.com/company/xonovatetech/?viewAsMember=true)
-
----
-
 **Next:** Move toward a visual interface and proper enclosure design.
